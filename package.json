@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  },
+  "name": "mannatech",
+  "version": "1.0.0",
+  "description": "네트워크 마케팅 신규 양성자 교육을 위한 백문백답 기반 교육 웹페이지입니다.",
+  "main": "extract_youtube_from_pdf.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
