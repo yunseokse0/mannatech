@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# PDF 파일 (용량이 크므로 제외)
+*.pdf
+
+# 임시 파일
+*.log
+.DS_Store
+
+# IDE 설정
+.vscode/
+.idea/
